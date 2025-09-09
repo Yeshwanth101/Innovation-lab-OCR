@@ -1,0 +1,316 @@
+{
+  "page": 2,
+  "title": "Page 2 - Closing Cost Details",
+  "instruction": "Extract each fee item under its respective category and break down amounts by borrower, seller, and others from Page 2 of the Closing Disclosure.",
+  "sections": [
+    {
+      "section": "Fee Categories",
+      "fee_categories": {
+        "Origination Charges": [
+          {
+            "label": "<Origination Charges Fee Name>",
+            "paid_to": "<Entity Name>",
+            "amount": {
+              "borrower": {
+                "at_closing": "$<amount>",
+                "before_closing": "$<amount>"
+              },
+              "seller": {
+                "at_closing": "$<amount>",
+                "before_closing": "$<amount>"
+              },
+              "other": "$<amount>"
+            },
+            "instructions": {
+              "label": "Name of the fee under this category",
+              "paid_to": "Entity receiving the payment for this fee",
+              "amount": {
+                "borrower": {
+                  "at_closing": "Amount paid by borrower at closing. Make sure to extract the amount only if its populated under Borrower Paid - At Closing",
+                  "before_closing": "Amount paid by borrower before closing. Make sure to extract the amount only if its populated under Borrower Paid - Before Closing"
+                },
+                "seller": {
+                  "at_closing": "Amount paid by seller at closing. Make sure to extract the amount only if its populated under Seller Paid - At Closing",
+                  "before_closing": "Amount paid by seller before closing. Make sure to extract the amount only if its populated under Seller Paid - Before Closing"
+                },
+                "other": "Amount paid by other parties"
+              }
+            }
+          }
+        ],
+        "Origination Charges Total": {
+          "total": "$<amount>",
+          "instructions": {
+            "total": "Total amount for all items listed under Origination Charges"
+          }
+        },
+        "Services Borrower Did Not Shop For": [
+          {
+            "label": "<Services Borrower Did Not Shop For Fee Name>",
+            "paid_to": "<Entity Name>",
+            "amount": {
+              "borrower": {
+                "at_closing": "$<amount>",
+                "before_closing": "$<amount>"
+              },
+              "seller": {
+                "at_closing": "$<amount>",
+                "before_closing": "$<amount>"
+              },
+              "other": "$<amount>"
+            },
+            "instructions": {
+              "label": "Name of the fee under this category",
+              "paid_to": "Entity receiving the payment for this fee",
+              "amount": {
+                "borrower": {
+                  "at_closing": "Amount paid by borrower at closing. Make sure to extract the amount only if its populated under Borrower Paid - At Closing",
+                  "before_closing": "Amount paid by borrower before closing. Make sure to extract the amount only if its populated under Borrower Paid - Before Closing"
+                },
+                "seller": {
+                  "at_closing": "Amount paid by seller at closing. Make sure to extract the amount only if its populated under Seller Paid - At Closing",
+                  "before_closing": "Amount paid by seller before closing. Make sure to extract the amount only if its populated under Seller Paid - Before Closing"
+                },
+                "other": "Amount paid by other parties"
+              }
+            }
+          }
+        ],
+        "Services Borrower Did Not Shop For Total": {
+          "total": "$<amount>",
+          "instructions": {
+            "total": "Total amount for all items listed under Services Borrower Did Not Shop For"
+          }
+        },
+        "Services Borrower Did Shop For": [
+          {
+            "label": "<Services Borrower Did Shop For Fee Name>",
+            "paid_to": "<Entity Name>",
+            "amount": {
+              "borrower": {
+                "at_closing": "$<amount>",
+                "before_closing": "$<amount>"
+              },
+              "seller": {
+                "at_closing": "$<amount>",
+                "before_closing": "$<amount>"
+              },
+              "other": "$<amount>"
+            },
+            "instructions": {
+              "label": "Name of the fee under this category",
+              "paid_to": "Entity receiving the payment for this fee",
+              "amount": {
+                "borrower": {
+                  "at_closing": "Amount paid by borrower at closing. Make sure to extract the amount only if its populated under Borrower Paid - At Closing",
+                  "before_closing": "Amount paid by borrower before closing. Make sure to extract the amount only if its populated under Borrower Paid - Before Closing"
+                },
+                "seller": {
+                  "at_closing": "Amount paid by seller at closing. Make sure to extract the amount only if its populated under Seller Paid - At Closing",
+                  "before_closing": "Amount paid by seller before closing. Make sure to extract the amount only if its populated under Seller Paid - Before Closing"
+                },
+                "other": "Amount paid by other parties"
+              }
+            }
+          }
+        ],
+        "Services Borrower Did Shop For Total": {
+          "total": "$<amount>",
+          "instructions": {
+            "total": "Total amount for all items listed under Services Borrower Did Shop For"
+          }
+        },
+        "Taxes and Government Fees": [
+          {
+            "label": "<Taxes and Government Fees Fee Name>",
+            "paid_to": "<Entity Name>",
+            "amount": {
+              "borrower": {
+                "at_closing": "$<amount>",
+                "before_closing": "$<amount>"
+              },
+              "seller": {
+                "at_closing": "$<amount>",
+                "before_closing": "$<amount>"
+              },
+              "other": "$<amount>"
+            },
+            "instructions": {
+              "label": "Name of the fee under this category. If name of the fee is Recording Fees, create itemized Recording Fee for Deed and Mortgage.",
+              "paid_to": "Entity receiving the payment for this fee",
+              "amount": {
+                "borrower": {
+                  "at_closing": "Amount paid by borrower at closing. Make sure to extract the amount only if its populated under Borrower Paid - At Closing",
+                  "before_closing": "Amount paid by borrower before closing. Make sure to extract the amount only if its populated under Borrower Paid - Before Closing"
+                },
+                "seller": {
+                  "at_closing": "Amount paid by seller at closing. Make sure to extract the amount only if its populated under Seller Paid - At Closing",
+                  "before_closing": "Amount paid by seller before closing. Make sure to extract the amount only if its populated under Seller Paid - Before Closing"
+                },
+                "other": "Amount paid by other parties"
+              }
+            }
+          }
+        ],
+        "Taxes and Government Fees Total": {
+          "total": "$<amount>",
+          "instructions": {
+            "total": "Total amount for all items listed under Taxes and Government Fees"
+          }
+        },
+        "Prepaids": [
+          {
+            "label": "<Prepaids Fee Name>",
+            "paid_to": "<Entity Name>",
+            "amount": {
+              "borrower": {
+                "at_closing": "$<amount>",
+                "before_closing": "$<amount>"
+              },
+              "seller": {
+                "at_closing": "$<amount>",
+                "before_closing": "$<amount>"
+              },
+              "other": "$<amount>"
+            },
+            "instructions": {
+              "label": "Name of the fee under this category",
+              "paid_to": "Entity receiving the payment for this fee",
+              "amount": {
+                "borrower": {
+                  "at_closing": "Amount paid by borrower at closing.",
+                  "before_closing": "Amount paid by borrower before closing."
+                },
+                "seller": {
+                  "at_closing": "Amount paid by seller at closing.",
+                  "before_closing": "Amount paid by seller before closing."
+                },
+                "other": "Amount paid by other parties"
+              }
+            }
+          }
+        ],
+        "Prepaids Total": {
+          "total": "$<amount>",
+          "instructions": {
+            "total": "Total amount for all items listed under Prepaids"
+          }
+        },
+        "Initial Escrow Payment": [
+          {
+            "label": "<Initial Escrow Payment Fee Name>",
+            "paid_to": "<Entity Name>",
+            "amount": {
+              "borrower": {
+                "at_closing": "$<amount>",
+                "before_closing": "$<amount>"
+              },
+              "seller": {
+                "at_closing": "$<amount>",
+                "before_closing": "$<amount>"
+              },
+              "other": "$<amount>"
+            },
+            "instructions": {
+              "label": "Name of the fee under this category",
+              "paid_to": "Entity receiving the payment for this fee",
+              "amount": {
+                "borrower": {
+                  "at_closing": "Amount paid by borrower at closing.",
+                  "before_closing": "Amount paid by borrower before closing."
+                },
+                "seller": {
+                  "at_closing": "Amount paid by seller at closing.",
+                  "before_closing": "Amount paid by seller before closing."
+                },
+                "other": "Amount paid by other parties"
+              }
+            }
+          }
+        ],
+        "Initial Escrow Payment Total": {
+          "total": "$<amount>",
+          "instructions": {
+            "total": "Total amount for all items listed under Initial Escrow Payment"
+          }
+        },
+        "Other": [
+          {
+            "label": "<Other Fee Name>",
+            "paid_to": "<Entity Name>",
+            "amount": {
+              "borrower": {
+                "at_closing": "$<amount>",
+                "before_closing": "$<amount>"
+              },
+              "seller": {
+                "at_closing": "$<amount>",
+                "before_closing": "$<amount>"
+              },
+              "other": "$<amount>"
+            },
+            "instructions": {
+              "label": "Name of the fee under this category",
+              "paid_to": "Entity receiving the payment for this fee",
+              "amount": {
+                "borrower": {
+                  "at_closing": "Amount paid by borrower at closing.",
+                  "before_closing": "Amount paid by borrower before closing."
+                },
+                "seller": {
+                  "at_closing": "Amount paid by seller at closing.",
+                  "before_closing": "Amount paid by seller before closing."
+                },
+                "other": "Amount paid by other parties"
+              }
+            }
+          }
+        ],
+        "Other Total": {
+          "total": "$<amount>",
+          "instructions": {
+            "total": "Total amount for all items listed under Other"
+          }
+        },
+        "Total Other Costs": {
+          "Total Other Costs": "$<amount>",
+          "instructions": {
+            "Total Other Costs": "Sum of all non-loan related charges (e.g., taxes, prepaid items)"
+          }
+        },
+        "Total Closing Costs": [
+          {
+            "label": "Total Closing Costs",
+            "paid_to": "Multiple Entities",
+            "amount": {
+              "borrower": {
+                "at_closing": "$<amount>",
+                "before_closing": "$<amount>"
+              },
+              "seller": {
+                "at_closing": "$<amount>",
+                "before_closing": "$<amount>"
+              },
+              "other": "$<amount>"
+            },
+            "instructions": {
+              "label": "Name of the fee under this category",
+              "paid_to": "Entity receiving the payment for this fee",
+              "amount": {
+                "borrower": {
+                  "at_closing": "Amount paid by borrower at closing",
+                  "before_closing": "Amount paid by borrower before closing"
+                },
+                "seller": {
+                  "at_closing": "Amount paid by seller at closing",
+                  "before_closing": "Amount paid by seller before closing"
+                },
+                "other": "Amount paid by other parties"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
